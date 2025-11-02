@@ -138,7 +138,15 @@ escape-route-maker/
 
 ## Screenshots
 
+<img width="1911" height="951" alt="Image" src="https://github.com/user-attachments/assets/a776da65-6ca2-4a27-b8fc-5d56c65831ec" />
 
+<img width="1905" height="1019" alt="Image" src="https://github.com/user-attachments/assets/0907e45f-ee5a-4866-9518-293a7fced033" />
+
+<img width="1905" height="1025" alt="Image" src="https://github.com/user-attachments/assets/cebd80d2-f139-4a13-acc3-743d2d86f7cd" />
+
+<img width="1901" height="916" alt="Image" src="https://github.com/user-attachments/assets/95f25846-3625-4559-a736-1406e8cf605a" />
+
+<img width="1899" height="1004" alt="Image" src="https://github.com/user-attachments/assets/6d92687a-295f-4170-a296-af23a4c57fa8" />
 
 ## 🎯 Features
 
